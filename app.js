@@ -1,4 +1,14 @@
 // Vul hieronder de instellingen van jouw Firebase-webapp in.
+const firebaseConfig = {
+  apiKey: "AIzaSyC8GOi5NBHchQbAqj94T_ZLCGqAl5FG3Vs",
+  authDomain: "e-kerstdag.firebaseapp.com",
+  databaseURL: "https://e-kerstdag-default-rtdb.europe-west1.firebasedatabase.app",
+  projectId: "e-kerstdag",
+  storageBucket: "e-kerstdag.firebasestorage.app",
+  messagingSenderId: "1073860249357",
+  appId: "1:1073860249357:web:07a6d538238558787e9244",
+  measurementId: "G-P89RXBCD5Y"
+};
 import { initializeApp } from 'https://www.gstatic.com/firebasejs/11.10.0/firebase-app.js';
 import { getAuth, signInAnonymously } from 'https://www.gstatic.com/firebasejs/11.10.0/firebase-auth.js';
 import { getDatabase, ref, get, set, onValue, runTransaction } from 'https://www.gstatic.com/firebasejs/11.10.0/firebase-database.js';
