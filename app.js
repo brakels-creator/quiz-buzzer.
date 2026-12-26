@@ -13,13 +13,6 @@ const firebaseConfig = {
 import { initializeApp } from 'https://www.gstatic.com/firebasejs/11.10.0/firebase-app.js';
 import { getAuth, signInAnonymously } from 'https://www.gstatic.com/firebasejs/11.10.0/firebase-auth.js';
 import { getDatabase, ref, get, set, onValue, runTransaction } from 'https://www.gstatic.com/firebasejs/11.10.0/firebase-database.js';
-const firebaseConfig = {
-  apiKey: 'VUL_HIER_IN',
-  authDomain: 'VUL_HIER_IN',
-  databaseURL: 'VUL_HIER_IN',
-  projectId: 'VUL_HIER_IN',
-  appId: 'VUL_HIER_IN'
-};
 const $ = id => document.getElementById(id);
 const app = initializeApp(firebaseConfig), auth = getAuth(app), db = getDatabase(app);
 let uid, room, role, stop, current = null, busy = false;
