@@ -1,4 +1,5 @@
 // Vul hieronder de instellingen van jouw Firebase-webapp in.
+// For Firebase JS SDK v7.20.0 and later, measurementId is optional
 const firebaseConfig = {
   apiKey: "AIzaSyC8GOi5NBHchQbAqj94T_ZLCGqAl5FG3Vs",
   authDomain: "e-kerstdag.firebaseapp.com",
